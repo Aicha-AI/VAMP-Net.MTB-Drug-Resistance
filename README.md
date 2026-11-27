@@ -25,15 +25,8 @@ The outputs are integrated at a **Late Fusion Node** via an adaptive gating mech
 * **Learnable Quality Aware:** Moves beyond binary VCF filters to learn from the continuous spectrum of sequencing confidence.
 * **High Interpretability:** Attention maps and fusion gates provide clinical insights into "why" a resistance call was made.
 
-## 📝 Citation
-If you use this work in your research, please cite:
-
- Boutorh, Aicha, Kamar Hibatallah Baghdadi, and Anais Daoud. "VAMP-Net: An Interpretable Multi-Path Network of Genomic Permutation-Invariant Set Attention and Quality-Aware 1D-CNN for MTB Drug Resistance." arXiv preprint arXiv:2512.21786 (2026) 
-
-
-
-## 🛠️ Installation
-...
+## 📝 Code Access
+Please refer to the project page: https://github.com/AISHA-Research/-VAMP-Net.MTB-Drug-Resistance
 
 ## 🏛️ Institutional Support
 Developed at the National School of Artificial Intelligence (ENSIA)
